@@ -57,9 +57,9 @@ export default function Home() {
           </div>
         </section>
         <section className="p-8 bg-event">
-          <h2 className="text-2xl font-semibold tracking-widest uppercase text-center mb-8">Planning novembre</h2>
+          <h2 className="text-2xl font-semibold tracking-widest uppercase text-center mb-8">Planning décembre</h2>
           <div className="grid grid-cols-1 gap-10">
-            <img className="h-auto max-w-full rounded-lg justify-self-center" loading="lazy" src="/images/planning novembre.webp" alt="Planning de novembre des visites, ateliers et animations de la mini-ferme Path'O Calme" />
+            <img className="h-auto max-w-full rounded-lg justify-self-center" loading="lazy" src="/images/planning decembre.webp" alt="Planning de décembre des visites, ateliers et animations de la mini-ferme Path'O Calme à Trept. Fermeture annuelle au public du 22 décembre 2026 au 22 janvier 2027 (médiation par l'animal, pet sitting et pension féline et NACS restent ouverts). Uniquement sur réservation au 06 52 86 71 60." />
           </div>
         </section>
         <section className="p-8 bg-event">
