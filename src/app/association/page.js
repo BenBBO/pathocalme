@@ -1,5 +1,6 @@
 "use client"
 import { motion } from "framer-motion";
+import Link from "next/link";
 import AdoptionCarousel from "../components/adoptionCarousel";
 
 const fadeUp = {
@@ -175,6 +176,13 @@ export default function Association() {
                   votre générosité envers nos animaux.
                 </p>
               </div>
+              <Link
+                href="/soutenir"
+                className="self-start inline-flex items-center gap-2 px-6 py-3 text-sm font-bold rounded-full bg-yellow-400 text-secondary hover:bg-yellow-300 shadow-md transition-all duration-200"
+              >
+                <span aria-hidden="true">♥</span>
+                Faire un don
+              </Link>
               {/* Photos placeholder */}
               <div className="association-photos-dons"></div>
             </motion.div>

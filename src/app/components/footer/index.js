@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const Footer = () => {
     return (<>
         <footer className="bg-white lg:grid lg:grid-cols-4">
@@ -65,6 +67,14 @@ const Footer = () => {
 
                                 </a>
                             </p>
+                        </div>
+                        <div>
+                            <p className="text-xs uppercase tracking-wide text-gray-500 mb-2">Nous soutenir</p>
+                            <p className="mt-6 text-sm text-gray-700">Aidez les animaux de la ferme à passer l&apos;hiver.</p>
+                            <Link href="/soutenir" className="mt-3 inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-full bg-yellow-400 text-secondary hover:bg-yellow-300 transition-colors duration-200">
+                                <span aria-hidden="true">♥</span>
+                                Faire un don
+                            </Link>
                         </div>
                     </div>
                 </div>

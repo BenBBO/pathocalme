@@ -62,6 +62,12 @@ const Sidebar = ({ isOpen, toggle }) => {
                             <p>L&apos;équipe</p>
                         </Link>
                     </li>
+                    <li className="mt-6">
+                        <Link href="/soutenir" onClick={toggle} className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-yellow-400 text-secondary font-semibold">
+                            <span aria-hidden="true">♥</span>
+                            <p>Nous soutenir</p>
+                        </Link>
+                    </li>
                 </ul>
             </div>
         </>
